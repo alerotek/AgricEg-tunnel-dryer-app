@@ -1,69 +1,36 @@
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-# 🌞 AgricEg Tunnel Dryer App
+## Getting Started
 
-[![Build Status](https://img.shields.io/badge/build-passing-brightgreen)](https://github.com/alerotek/AgricEg-tunnel-dryer-app/actions)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Python](https://img.shields.io/badge/python-3.9%2B-blue)](https://www.python.org/)
+First, run the development server:
 
-A digital tool designed to support smallholder farmers — starting in Kilifi, Kenya — with efficient post-harvest drying using solar tunnel dryers. The app enables tracking of drying sessions, analyzing outcomes, and improving crop quality and shelf life.
+```bash
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
+```
 
----
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-## 🌿 Project Goal
+You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-To reduce post-harvest losses by helping farmers digitally monitor solar drying operations, maintain drying logs, and get data-driven insights on efficiency.
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
----
+## Learn More
 
-## 🧰 Features
+To learn more about Next.js, take a look at the following resources:
 
-- 📦 Batch logging (crop type, weight, start/end time)
-- 🌞 Drying session tracking & dryer utilization
-- 📊 Analytics: drying time, weight loss, efficiency
-- 📝 Notes & feedback for continuous improvement
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
----
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
-## ⚙️ Tech Stack
+## Deploy on Vercel
 
-- `Python` (Flask or Streamlit)
-- `Google Sheets` / `SQLite` (data handling)
-- `HTML/CSS` (for optional UI enhancements)
-- Deployment: Local or low-cost cloud platforms
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
----
-
-## 🚀 Getting Started
-
-1. **Clone the repo**
-   ```bash
-   git clone https://github.com/alerotek/AgricEg-tunnel-dryer-app.git
-   cd AgricEg-tunnel-dryer-app
-Install dependencies
-
-bash
-Copy
-Edit
-pip install -r requirements.txt
-Run the app
-
-bash
-Copy
-Edit
-python app.py
-🧪 Example Use Case
-A farmer logs their cassava drying batch. The app tracks start and end times, calculates moisture loss, and generates an output report for future optimization.
-
-📌 Project Status
-🛠 In development – MVP phase supporting initial farmer trials in Kilifi.
-
-🤝 Contributing
-Got ideas or want to help? Feel free to fork, raise issues, or submit PRs.
-
-📄 License
-This project is licensed under the MIT License by Alerotek
-🙋‍♀️ Author
-Developed by kevin Munje 
-In partnership with Alerotek & Kilifi-based farming communities.
-https://agric-eg-tunnel-dryer-app.vercel.app/
-
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
